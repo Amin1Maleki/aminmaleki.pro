@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800;900&display=swap');
+
+html,
+body,
+#root {
+  height: 100%;
+  scroll-behavior: smooth;
+  background-color: #f5f3ee;
+}
+
+/* جلوگیری از اسکرول افقی ناخواسته */
+body {
+  overflow-x: hidden;
+}
