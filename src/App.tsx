@@ -406,7 +406,7 @@ export default function App() {
                       Bridging user needs and business <span className="text-[#FF4D00]">growth</span>.
                     </h1>
                     <p className="font-light text-[#181818] text-left" style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(18px, 2vw, 24px)" }}>
-                      <b>Hi.</b> I'm Amin Abdolmaleki, a Product Designer with 4+ years of experience turning user insights and data into products that drive measurable business impact.
+                      <b>Hi.</b> <br></br> I'm <b>Amin Abdolmaleki</b>, a Product Designer with 4+ years of experience turning user insights and data into products that drive measurable business impact.
                     </p>
                     
                     <div className="mt-4 flex justify-start">
