@@ -15,11 +15,9 @@ const IMPACT_STATS = [
   { value: 12, suffix: "", prefix: "x", label: "BETTER FRAUD DETECTION" },
 ];
 
-// دیتای پروژه‌ها: هر پروژه شامل عنوان، زیرمتن، عکس تامبنیل و آرایه عکس‌های داخل مودال است
 const PROJECTS = [
   {
     title: "Designing around user expectations, not assumptions.",
-    // subtitle: "Fintech & Crypto",
     thumbnail: "/id-deposit-case-study/Thumbnail.png",
     modalImages: [
       "/id-deposit-case-study/Container.png",
@@ -32,7 +30,6 @@ const PROJECTS = [
   },
   {
     title: "Turning deposit friction into a better experience.",
-    // subtitle: "Design System",
     thumbnail: "/irt-deposit-flow-case-study/Thumbnail.png",
     modalImages: [
       "/irt-deposit-flow-case-study/1.png",
@@ -48,7 +45,6 @@ const PROJECTS = [
   },
   {
     title: "Making a good product idea work better.",
-    // subtitle: "Web3 Experience",
     thumbnail: "/crypto-time-travel-case-study/Thumbnail.png",
     modalImages: [
       "/crypto-time-travel-case-study/1.png",
@@ -181,7 +177,6 @@ function AnimatedCounter({ target, suffix, prefix }: { target: number; suffix: s
     return () => cancelAnimationFrame(frame);
   }, [started, absTarget]);
 
-  // منطق تعیین علامت یا پیشوند
   let displaySign = "+";
   if (isNegative) {
     displaySign = "-";
@@ -192,12 +187,42 @@ function AnimatedCounter({ target, suffix, prefix }: { target: number; suffix: s
   return (
     <div ref={sectionRef} className="flex gap-2 items-end">
       <div className="min-w-5 md:min-w-6 flex justify-center items-center">
-      <p className="font-bold text-accent text-3xl md:text-4xl leading-none">{displaySign}</p>
-    </div>
+        <p className="font-bold text-accent text-3xl md:text-4xl leading-none">{displaySign}</p>
+      </div>
       <p className="font-bold leading-none tracking-tight whitespace-nowrap text-[#181818]"
         style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(32px, 4vw, 32px)", letterSpacing: "-1.04px" }}>
         {count}{suffix}
       </p>
+    </div>
+  );
+}
+
+// کامپوننت موشن‌دار هیرو (جایگزین عکس قبلی)
+function HeroMotion() {
+  return (
+    <div className="w-full h-full min-h-[450px] lg:min-h-full bg-[#EBE7DF] flex items-center justify-center relative overflow-hidden p-8 md:p-16 border-l border-[#181818]/10">
+      <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#181818_1px,transparent_1px)] [background-size:16px_16px]" />
+
+      <div className="w-full max-w-sm bg-[#181818] text-[#f5f3ee] p-8 flex flex-col justify-between shadow-2xl relative z-10 animate-fade-in">
+        <div className="flex justify-between items-center mb-12">
+          <span className="text-xs tracking-widest text-accent uppercase font-mono">Impact Metric</span>
+          <span className="w-2.5 h-2.5 rounded-full bg-accent animate-pulse" />
+        </div>
+
+        <div className="flex flex-col gap-2">
+          <h3 className="text-5xl md:text-6xl font-extrabold tracking-tight text-[#f5f3ee]" style={{ fontFamily: "Montserrat, sans-serif" }}>
+            +42%
+          </h3>
+          <p className="text-sm md:text-base text-[#bebcb8] font-light leading-relaxed" style={{ fontFamily: "Montserrat, sans-serif" }}>
+            Conversion & User Retention Growth in Fintech Platform.
+          </p>
+        </div>
+
+        <div className="mt-8 pt-4 border-t border-[#f5f3ee]/10 flex justify-between items-center text-xs text-[#bebcb8] font-mono">
+          <span>STATUS: LIVE</span>
+          <span className="text-accent">DATA-DRIVEN</span>
+        </div>
+      </div>
     </div>
   );
 }
@@ -212,15 +237,10 @@ function CaseStudyCard({ project, onClick }: { project: typeof PROJECTS[0]; onCl
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
     >
-      {/* تامبنیل با نسبت مربع */}
       <div className="relative w-full bg-[#181818] flex items-center justify-center overflow-hidden" style={{ aspectRatio: "4 / 3" }}>
          <img src={project.thumbnail} alt={project.title} className="w-full h-full object-cover" />
       </div>
       <div className="flex flex-col gap-3 md:gap-4 w-full">
-        <p className="font-light leading-normal text-base w-full transition-colors duration-300"
-          style={{ fontFamily: "Montserrat, sans-serif", color: hovered ? "#f5f3ee" : "#181818" }}>
-          {project.subtitle}
-        </p>
         <p className="font-normal text-xl md:text-2xl tracking-tight w-full transition-colors duration-300"
           style={{ fontFamily: "Montserrat, sans-serif", letterSpacing: "-0.48px", color: hovered ? "#f5f3ee" : "#181818" }}>
           {project.title}
@@ -314,7 +334,6 @@ export default function App() {
   const impactFade = useScrollFadeIn(0.1);
   const aboutFade = useScrollFadeIn(0.1);
 
-  // رصد سکشن Work برای محو کردن فلش هیرو
   useEffect(() => {
     const workSection = document.getElementById("work");
     if (!workSection) return;
@@ -377,7 +396,7 @@ export default function App() {
             
             <button 
               onClick={(e) => handleSmooth(e, '#contact')}
-              className="bg-transparent border border-[#181818] text-[#181818] font-bold text-sm md:text-md px-8 py-3 rounded-none hover:border-accent hover:text-accent transition-colors flex items-center justify-center cursor-pointer" 
+              className="bg-transparent border border-[#181818] text-[#181818] font-bold text-sm md:text-base px-8 py-3 rounded-none hover:border-accent hover:text-accent transition-colors flex items-center justify-center cursor-pointer" 
               style={{ fontFamily: "Montserrat, sans-serif" }}
             >
               CONTACT
@@ -461,13 +480,11 @@ export default function App() {
                 workFade.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"
               }`}
             >
-              {/* هدر بخش کارها به همراه دکمه See more در دسکتاپ */}
               <div className="flex flex-col md:flex-row md:items-center justify-between mb-6 md:mb-12 gap-4">
                 <h2 className="font-extrabold text-[#181818] tracking-tight" style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(28px, 4vw, 40px)" }}>
                   Selected work
                 </h2>
                 
-                {/* دکمه See more مخصوص دسکتاپ */}
                 <a 
                   href="https://behance.net/amin-abdolmaleki" 
                   target="_blank" 
@@ -488,7 +505,6 @@ export default function App() {
                 ))}
               </div>
 
-              {/* دکمه See more مخصوص موبایل */}
               <div className="flex md:hidden justify-center mt-8">
                 <a 
                   href="https://behance.net/amin-abdolmaleki" 
@@ -519,10 +535,9 @@ export default function App() {
               </h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
                 {IMPACT_STATS.map((stat, i) => (
-                  <div key={i} className="bg-[#EBE7DF] flex flex-col gap-3 p-6 md:p-8 rounded-none">
-                    {/* ارسال prefix به کامپوننت */}
+                  <div key={i} className="bg-[#EBE7DF] flex flex-col gap-3 p-5 md:p-8 rounded-none">
                     <AnimatedCounter target={stat.value} suffix={stat.suffix} prefix={stat.prefix} />
-                    <p className="font-normal text-[#181818] tracking-tight" style={{ fontFamily: "Montserrat, sans-serif" }}>{stat.label}</p>
+                    <p className="font-normal text-[#181818] tracking-tight text-sm md:text-base" style={{ fontFamily: "Montserrat, sans-serif" }}>{stat.label}</p>
                   </div>
                 ))}
               </div>
@@ -541,12 +556,13 @@ export default function App() {
                 About me
               </h2>
               <p className="font-light text-[#181818]" style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(18px, 2vw, 24px)", lineHeight: 1.6 }}>
-                I'm a Product Designer with  4+ years  of experience designing data-informed products and collaborating across cross-functional teams to solve product challenges. Experienced in driving initiatives from discovery and research through experimentation, delivery, and post-launch analysis. Focused on combining user insights, quantitative data, and business strategy to build products that create measurable impact.              </p>
+                I'm a Product Designer with 4+ years of experience designing data-informed products and collaborating across cross-functional teams to solve product challenges. Experienced in driving initiatives from discovery and research through experimentation, delivery, and post-launch analysis. Focused on combining user insights, quantitative data, and business strategy to build products that create measurable impact.
+              </p>
             </div>
           </section>
         </main>
 
-       {/* Contact Section */}
+        {/* Contact Section */}
         <section id="contact" className="w-full bg-[#181818] flex justify-center">
           <div className="w-full max-w-[1440px] px-6 py-10 md:py-32 flex flex-col md:flex-row justify-between items-start gap-16">
             
@@ -590,7 +606,7 @@ export default function App() {
 
         <footer className="w-full bg-[#181818] border-t border-[#f5f3ee]/10 flex justify-center">
           <div className="w-full max-w-[1440px] px-5 py-6 flex items-center justify-between text-[#bebcb8] text-xs md:text-sm" style={{ fontFamily: "Montserrat, sans-serif" }}>
-            <p>Designed and developed by Amin Abdolmaleki</p>
+            <p>Amin Abdolmaleki</p>
             <p className="opacity-50">2026</p>
           </div>
         </footer>
