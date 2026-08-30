@@ -422,7 +422,7 @@ export default function App() {
               >
                 {/* ستون متن: کل بلاک در موبایل وسط‌چین (justify-center items-center) اما محتوا چپ‌چین (text-left) است */}
                 <div className="flex flex-col justify-center items-center lg:items-start flex-1 p-[28px] lg:py-[80px] lg:px-[100px]">
-                  <div className="flex flex-col gap-9 text-left mx-auto lg:mx-0 w-full max-w-[580px]">
+                  <div className="flex flex-col gap-4 md:gap-9 text-left mx-auto lg:mx-0 w-full max-w-[580px]">
                     <h1 className="font-bold text-[#181818] leading-[1.1] tracking-tight text-left" style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(40px, 4vw, 60px)" }}>
                       Bridging user needs and business <span className="text-accent">growth</span>.
                     </h1>
