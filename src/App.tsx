@@ -191,9 +191,9 @@ function AnimatedCounter({ target, suffix, prefix }: { target: number; suffix: s
 
   return (
     <div ref={sectionRef} className="flex gap-2 items-center">
-      <p className="font-bold text-accent text-4xl leading-none">{displaySign}</p>
+      <p className="font-bold text-accent text-3xl md:text-4xl leading-none">{displaySign}</p>
       <p className="font-bold leading-none tracking-tight whitespace-nowrap text-[#181818]"
-        style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(36px, 4vw, 32px)", letterSpacing: "-1.04px" }}>
+        style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(32px, 4vw, 32px)", letterSpacing: "-1.04px" }}>
         {count}{suffix}
       </p>
     </div>
@@ -469,7 +469,7 @@ export default function App() {
                   style={{ fontFamily: "Montserrat, sans-serif" }}
                 >
                   See more
-                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2.5} stroke="currentColor" className="w-5 h-5">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-5 h-5">
                     <path strokeLinecap="round" strokeLinejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
                   </svg>
                 </a>
@@ -491,7 +491,7 @@ export default function App() {
                   style={{ fontFamily: "Montserrat, sans-serif" }}
                 >
                   See more
-                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2.5} stroke="currentColor" className="w-5 h-5">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
                     <path strokeLinecap="round" strokeLinejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
                   </svg>
                 </a>
@@ -512,7 +512,7 @@ export default function App() {
               </h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
                 {IMPACT_STATS.map((stat, i) => (
-                  <div key={i} className="bg-[#EBE7DF] flex flex-col gap-3 p-8 rounded-none">
+                  <div key={i} className="bg-[#EBE7DF] flex flex-col gap-3 p-6 md:p-8 rounded-none">
                     {/* ارسال prefix به کامپوننت */}
                     <AnimatedCounter target={stat.value} suffix={stat.suffix} prefix={stat.prefix} />
                     <p className="font-normal text-[#181818] tracking-tight" style={{ fontFamily: "Montserrat, sans-serif" }}>{stat.label}</p>
@@ -541,7 +541,7 @@ export default function App() {
 
        {/* Contact Section */}
         <section id="contact" className="w-full bg-[#181818] flex justify-center">
-          <div className="w-full max-w-[1440px] px-8 py-10 md:py-24 md:py-32 flex flex-col md:flex-row justify-between items-start gap-16">
+          <div className="w-full max-w-[1440px] px-6 py-10 md:py-32 flex flex-col md:flex-row justify-between items-start gap-16">
             
             <div className="w-full md:w-[60%] flex flex-col gap-6">
               <h2 className="font-bold text-[#f5f3ee] tracking-tight" style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(28px, 4vw, 48px)" }}>
