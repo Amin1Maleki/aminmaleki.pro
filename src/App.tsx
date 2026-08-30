@@ -412,16 +412,21 @@ export default function App() {
                     </p>
                     
                     <div className="mt-4 flex justify-start">
-                      <button className="bg-[#181818] text-[#f5f3ee] justify-center w-full md:w-fit font-normal text-md md:text-lg px-12 py-4 md:py-5 rounded-none hover:bg-accent transition-colors inline-flex items-center gap-4 cursor-pointer" style={{ fontFamily: "Montserrat, sans-serif" }}>
+                      <a 
+                        href="/amin-abdolmaleki-resume.pdf" 
+                        download="Amin_Abdolmaleki_Resume.pdf"
+                        className="bg-[#181818] text-[#f5f3ee] justify-center w-full md:w-fit font-normal text-md md:text-lg px-12 py-4 md:py-5 rounded-none hover:bg-accent transition-colors inline-flex items-center gap-4 cursor-pointer" 
+                        style={{ fontFamily: "Montserrat, sans-serif" }}
+                      >
                         DOWNLOAD RESUME
-                      </button>
+                      </a>
                     </div>
                   </div>
                 </div>
                 
                 {/* کارت مشکی با عرض ۳۵ درصد و افکت نویز (Grain Texture) */}
-                <div className="hidden lg:flex w-[35%] bg-accent flex-col justify-end self-stretch overflow-hidden relative">
-                   <img src="/hero-image.png" alt="Amin Abdolmaleki" className="w-full h-full object-cover object-bottom z-0" />
+                <div className="hidden lg:flex w-[35%] bg-[#181818] flex-col justify-end self-stretch overflow-hidden relative">
+                   <img src="/hero-image2.png" alt="Amin Abdolmaleki" className="w-full h-full object-cover object-bottom z-0" />
                    
                    {/* لایه افکت نویز روی کل کارت */}
                    <div 
