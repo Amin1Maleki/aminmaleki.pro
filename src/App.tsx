@@ -461,7 +461,7 @@ export default function App() {
             {/* فلش هدایت‌گر پایین هیرو */}
             <button 
               onClick={(e) => handleSmooth(e, '#work')}
-              className={`absolute bottom-6 left-1/2 -translate-x-1/2 bg-[#181818] w-12 h-12 flex items-center justify-center hover:bg-accent transition-all duration-300 z-20 cursor-pointer ${
+              className={`absolute bottom-8 md:bottom-6 left-1/2 -translate-x-1/2 bg-[#181818] w-12 h-12 flex items-center justify-center hover:bg-accent transition-all duration-300 z-20 cursor-pointer ${
                 isWorkVisible ? "opacity-0 pointer-events-none translate-y-4" : "opacity-100 translate-y-0"
               }`}
               aria-label="Scroll to Work"
