@@ -547,21 +547,21 @@ export default function App() {
               <h2 className="font-bold text-[#f5f3ee] tracking-tight" style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(28px, 4vw, 48px)" }}>
                 Have a complex product problem that needs solving?
               </h2>
-              <p className="font-light text-accent text-2xl md:text-3xl" style={{ fontFamily: "Montserrat, sans-serif" }}>Let's talk.</p>
+              <p className="font-light text-accent text-xl md:text-3xl" style={{ fontFamily: "Montserrat, sans-serif" }}>Let's talk.</p>
             </div>
 
             <div className="w-full md:w-[40%] flex flex-col">
               <div className="h-px bg-[#f5f3ee]/20" />
               
               <div className="flex items-center justify-between py-6">
-                <span className="text-[#bebcb8] text-sm md:text-md tracking-widest">EMAIL</span>
-                <a href="mailto:amin.abdolmaleki@gmail.com" className="text-[#f5f3ee] font-semibold hover:text-accent transition-colors">1amin.abdolmaleki@gmail.com</a>
+                <span className="text-[#bebcb8] text-xs md:text-md tracking-widest">EMAIL</span>
+                <a href="mailto:amin.abdolmaleki@gmail.com" className="text-[#f5f3ee] text-sm md:text-base font-semibold hover:text-accent transition-colors">1amin.abdolmaleki@gmail.com</a>
               </div>
               <div className="h-px bg-[#f5f3ee]/20" />
 
               <div className="flex items-center justify-between py-6">
-                <span className="text-[#bebcb8] text-base md:text-md tracking-widest">LINKEDIN</span>
-                <a href="https://linkedin.com/in/amin-abdolmaleki" target="_blank" rel="noopener noreferrer" className="text-[#f5f3ee] font-semibold hover:text-accent transition-colors underline md:no-underline">
+                <span className="text-[#bebcb8] text-xs md:text-md tracking-widest">LINKEDIN</span>
+                <a href="https://linkedin.com/in/amin-abdolmaleki" target="_blank" rel="noopener noreferrer" className="text-[#f5f3ee] text-sm md:text-base font-semibold hover:text-accent transition-colors underline md:no-underline">
                   <span className="inline md:hidden">amin-abdolmaleki</span>
                   <span className="hidden md:inline">linkedin.com/in/amin-abdolmaleki</span>
                 </a>
@@ -569,8 +569,8 @@ export default function App() {
               <div className="h-px bg-[#f5f3ee]/20" />
 
               <div className="flex items-center justify-between py-6">
-                <span className="text-[#bebcb8] text-sm md:text-md tracking-widest">BEHANCE</span>
-                <a href="https://behance.net/amin-abdolmaleki" target="_blank" rel="noopener noreferrer" className="text-[#f5f3ee] font-semibold hover:text-accent transition-colors underline md:no-underline">
+                <span className="text-[#bebcb8] text-xs md:text-md tracking-widest">BEHANCE</span>
+                <a href="https://behance.net/amin-abdolmaleki" target="_blank" rel="noopener noreferrer" className="text-[#f5f3ee] font-semibold text-sm md:text-base hover:text-accent transition-colors underline md:no-underline">
                   <span className="inline md:hidden">amin-abdolmaleki</span>
                   <span className="hidden md:inline">behance.net/amin-abdolmaleki</span>
                 </a>
@@ -582,7 +582,7 @@ export default function App() {
         </section>
 
         <footer className="w-full bg-[#181818] border-t border-[#f5f3ee]/10 flex justify-center">
-          <div className="w-full max-w-[1440px] px-5 py-6 flex items-center justify-between text-[#bebcb8] text-sm" style={{ fontFamily: "Montserrat, sans-serif" }}>
+          <div className="w-full max-w-[1440px] px-5 py-6 flex items-center justify-between text-[#bebcb8] text-xs md:text-sm" style={{ fontFamily: "Montserrat, sans-serif" }}>
             <p>Designed and developed by Amin Abdolmaleki</p>
             <p className="opacity-50">2026</p>
           </div>
