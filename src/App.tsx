@@ -191,7 +191,7 @@ function AnimatedCounter({ target, suffix, prefix }: { target: number; suffix: s
 
   return (
     <div ref={sectionRef} className="flex gap-2 items-center">
-      <p className="font-bold text-[#FF4D00] text-4xl leading-none">{displaySign}</p>
+      <p className="font-bold text-accent text-4xl leading-none">{displaySign}</p>
       <p className="font-bold leading-none tracking-tight whitespace-nowrap text-[#181818]"
         style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(36px, 4vw, 32px)", letterSpacing: "-1.04px" }}>
         {count}{suffix}
@@ -274,7 +274,7 @@ function ProjectModal({ project, onClose }: { project: typeof PROJECTS[0]; onClo
 
       <button
         onClick={triggerClose}
-        className={`fixed top-6 right-6 md:top-8 md:right-8 bg-[#f5f3ee] text-[#181818] w-12 h-12 flex items-center justify-center hover:bg-[#FF4D00] hover:text-[#f5f3ee] transition-all duration-500 ease-out z-[120] rounded-none cursor-pointer shadow-2xl ${
+        className={`fixed top-6 right-6 md:top-8 md:right-8 bg-[#f5f3ee] text-[#181818] w-12 h-12 flex items-center justify-center hover:bg-accent hover:text-[#f5f3ee] transition-all duration-500 ease-out z-[120] rounded-none cursor-pointer shadow-2xl ${
           isClosing || !isOpen ? "opacity-0 scale-95" : "opacity-100 scale-100"
         }`}
         aria-label="Close modal"
@@ -353,8 +353,8 @@ export default function App() {
         {/* Header */}
         <nav className="sticky top-0 z-50 w-full flex items-center justify-center bg-[#f5f3ee]/80 backdrop-blur-md px-5 md:px-20 py-6">
           <div className="w-full max-w-[1440px] flex items-center justify-between md:px-4">
-            <p className="font-black min-w-[136px] text-[#181818] text-4xl md:text-4xl" style={{ fontFamily: "Montserrat, sans-serif" }}>
-              amin<span className="text-[#FF4D00]">.</span>
+            <p className="font-black min-w-[136px] text-[#181818] text-3xl md:text-4xl" style={{ fontFamily: "Montserrat, sans-serif" }}>
+              amin<span className="text-accent">.</span>
             </p>
             <div className="hidden md:flex gap-8 items-center">
               {NAV_LINKS.map(({ label, href }) => {
@@ -364,7 +364,7 @@ export default function App() {
                     key={href} 
                     href={href} 
                     onClick={(e) => handleSmooth(e, href)}
-                    className={`font-normal text-md transition-colors duration-200 hover:text-[#FF4D00] ${isActive ? "text-[#FF4D00]" : "text-[#181818]"}`}
+                    className={`font-normal text-md transition-colors duration-200 hover:text-accent ${isActive ? "text-accent" : "text-[#181818]"}`}
                     style={{ fontFamily: "Montserrat, sans-serif" }}
                   >
                     {label}
@@ -375,7 +375,7 @@ export default function App() {
             
             <button 
               onClick={(e) => handleSmooth(e, '#contact')}
-              className="bg-transparent border border-[#181818] text-[#181818] font-bold text-md px-8 py-3 rounded-none hover:border-[#FF4D00] hover:text-[#FF4D00] transition-colors flex items-center justify-center cursor-pointer" 
+              className="bg-transparent border border-[#181818] text-[#181818] font-bold text-base md:text-md px-8 py-3 rounded-none hover:border-accent hover:text-accent transition-colors flex items-center justify-center cursor-pointer" 
               style={{ fontFamily: "Montserrat, sans-serif" }}
             >
               CONTACT
@@ -400,17 +400,17 @@ export default function App() {
                 }`}
               >
                 {/* ستون متن: کل بلاک در موبایل وسط‌چین (justify-center items-center) اما محتوا چپ‌چین (text-left) است */}
-                <div className="flex flex-col justify-center items-center lg:items-start flex-1 p-[40px] lg:py-[80px] lg:px-[100px]">
+                <div className="flex flex-col justify-center items-center lg:items-start flex-1 p-[28px] lg:py-[80px] lg:px-[100px]">
                   <div className="flex flex-col gap-9 text-left mx-auto lg:mx-0 w-full max-w-[580px]">
-                    <h1 className="font-bold text-[#181818] leading-[1.1] tracking-tight text-left" style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(48px, 4vw, 60px)" }}>
-                      Bridging user needs and business <span className="text-[#FF4D00]">growth</span>.
+                    <h1 className="font-bold text-[#181818] leading-[1.1] tracking-tight text-left" style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(40px, 4vw, 60px)" }}>
+                      Bridging user needs and business <span className="text-accent">growth</span>.
                     </h1>
                     <p className="font-light text-[#181818] text-left" style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(18px, 2vw, 24px)" }}>
                       <b>Hi.</b> <br></br> I'm <b>Amin Abdolmaleki</b>, a Product Designer with 4+ years of experience turning user insights and data into products that drive measurable business impact.
                     </p>
                     
                     <div className="mt-4 flex justify-start">
-                      <button className="bg-[#181818] text-[#f5f3ee] justify-center w-full md:w-fit font-normal text-lg px-12 py-4 md:py-5 rounded-none hover:bg-[#FF4D00] transition-colors inline-flex items-center gap-4 cursor-pointer" style={{ fontFamily: "Montserrat, sans-serif" }}>
+                      <button className="bg-[#181818] text-[#f5f3ee] justify-center w-full md:w-fit font-normal text-md md:text-lg px-12 py-4 md:py-5 rounded-none hover:bg-accent transition-colors inline-flex items-center gap-4 cursor-pointer" style={{ fontFamily: "Montserrat, sans-serif" }}>
                         DOWNLOAD RESUME
                       </button>
                     </div>
@@ -418,7 +418,7 @@ export default function App() {
                 </div>
                 
                 {/* کارت مشکی با عرض ۳۵ درصد و افکت نویز (Grain Texture) */}
-                <div className="hidden lg:flex w-[35%] bg-[#fd4300] flex-col justify-end self-stretch overflow-hidden relative">
+                <div className="hidden lg:flex w-[35%] bg-accent flex-col justify-end self-stretch overflow-hidden relative">
                    <img src="/hero-image.png" alt="Amin Abdolmaleki" className="w-full h-full object-cover object-bottom z-0" />
                    
                    {/* لایه افکت نویز روی کل کارت */}
@@ -435,7 +435,7 @@ export default function App() {
             {/* فلش هدایت‌گر پایین هیرو */}
             <button 
               onClick={(e) => handleSmooth(e, '#work')}
-              className={`absolute bottom-6 left-1/2 -translate-x-1/2 bg-[#181818] w-12 h-12 flex items-center justify-center hover:bg-[#FF4D00] transition-all duration-300 z-20 cursor-pointer ${
+              className={`absolute bottom-6 left-1/2 -translate-x-1/2 bg-[#181818] w-12 h-12 flex items-center justify-center hover:bg-accent transition-all duration-300 z-20 cursor-pointer ${
                 isWorkVisible ? "opacity-0 pointer-events-none translate-y-4" : "opacity-100 translate-y-0"
               }`}
               aria-label="Scroll to Work"
@@ -465,7 +465,7 @@ export default function App() {
                   href="https://behance.net/amin-abdolmaleki" 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="hidden md:flex items-center gap-2 text-[#181818] font-normal text-lg hover:text-[#FF4D00] transition-colors cursor-pointer"
+                  className="hidden md:flex items-center gap-2 text-[#181818] font-normal text-lg hover:text-accent transition-colors cursor-pointer"
                   style={{ fontFamily: "Montserrat, sans-serif" }}
                 >
                   See more
@@ -487,7 +487,7 @@ export default function App() {
                   href="https://behance.net/amin-abdolmaleki" 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="flex items-center gap-2 text-[#181818] font-normal text-md hover:text-[#FF4D00] transition-colors cursor-pointer"
+                  className="flex items-center gap-2 text-[#181818] font-normal text-md hover:text-accent transition-colors cursor-pointer"
                   style={{ fontFamily: "Montserrat, sans-serif" }}
                 >
                   See more
@@ -547,7 +547,7 @@ export default function App() {
               <h2 className="font-bold text-[#f5f3ee] tracking-tight" style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(36px, 4vw, 48px)" }}>
                 Have a complex product problem that needs solving?
               </h2>
-              <p className="font-light text-[#fd4300] text-2xl md:text-3xl" style={{ fontFamily: "Montserrat, sans-serif" }}>Let's talk.</p>
+              <p className="font-light text-accent text-2xl md:text-3xl" style={{ fontFamily: "Montserrat, sans-serif" }}>Let's talk.</p>
             </div>
 
             <div className="w-full md:w-[40%] flex flex-col">
@@ -555,19 +555,19 @@ export default function App() {
               
               <div className="flex items-center justify-between py-6">
                 <span className="text-[#bebcb8] text-sm md:text-md tracking-widest">EMAIL</span>
-                <a href="mailto:amin.abdolmaleki@gmail.com" className="text-[#f5f3ee] font-semibold hover:text-[#FF4D00] transition-colors">amin.abdolmaleki@gmail.com</a>
+                <a href="mailto:amin.abdolmaleki@gmail.com" className="text-[#f5f3ee] font-semibold hover:text-accent transition-colors">amin.abdolmaleki@gmail.com</a>
               </div>
               <div className="h-px bg-[#f5f3ee]/20" />
 
               <div className="flex items-center justify-between py-6">
                 <span className="text-[#bebcb8] text-sm md:text-md tracking-widest">LINKEDIN</span>
-                <a href="https://linkedin.com/in/amin-abdolmaleki" target="_blank" rel="noopener noreferrer" className="text-[#f5f3ee] font-semibold hover:text-[#FF4D00] transition-colors">linkedin.com/in/amin-abdolmaleki</a>
+                <a href="https://linkedin.com/in/amin-abdolmaleki" target="_blank" rel="noopener noreferrer" className="text-[#f5f3ee] font-semibold hover:text-accent transition-colors">linkedin.com/in/amin-abdolmaleki</a>
               </div>
               <div className="h-px bg-[#f5f3ee]/20" />
 
               <div className="flex items-center justify-between py-6">
                 <span className="text-[#bebcb8] text-sm md:text-md tracking-widest">BEHANCE</span>
-                <a href="https://behance.net/amin-abdolmaleki" target="_blank" rel="noopener noreferrer" className="text-[#f5f3ee] font-semibold hover:text-[#FF4D00] transition-colors">behance.net/amin-abdolmaleki</a>
+                <a href="https://behance.net/amin-abdolmaleki" target="_blank" rel="noopener noreferrer" className="text-[#f5f3ee] font-semibold hover:text-accent transition-colors">behance.net/amin-abdolmaleki</a>
               </div>
               <div className="h-px bg-[#f5f3ee]/20" />
             </div>
