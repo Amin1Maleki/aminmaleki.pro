@@ -351,7 +351,7 @@ export default function App() {
       <div className="flex flex-col items-center w-full" style={{ backgroundColor: "#f5f3ee" }}>
         
         {/* Header */}
-        <nav className="sticky top-0 z-50 w-full flex items-center justify-center bg-[#f5f3ee]/80 backdrop-blur-md px-5 md:px-20 py-6">
+        <nav className="sticky top-0 z-50 w-full flex items-center justify-center bg-[#f5f3ee]/80 backdrop-blur-md py-4 px-5 md:px-20 md:py-6">
           <div className="w-full max-w-[1440px] flex items-center justify-between md:px-4">
             <p className="font-black min-w-[136px] text-[#181818] text-3xl md:text-4xl" style={{ fontFamily: "Montserrat, sans-serif" }}>
               amin<span className="text-accent">.</span>
@@ -375,7 +375,7 @@ export default function App() {
             
             <button 
               onClick={(e) => handleSmooth(e, '#contact')}
-              className="bg-transparent border border-[#181818] text-[#181818] font-bold text-base md:text-md px-8 py-3 rounded-none hover:border-accent hover:text-accent transition-colors flex items-center justify-center cursor-pointer" 
+              className="bg-transparent border border-[#181818] text-[#181818] font-bold text-sm md:text-md px-8 py-3 rounded-none hover:border-accent hover:text-accent transition-colors flex items-center justify-center cursor-pointer" 
               style={{ fontFamily: "Montserrat, sans-serif" }}
             >
               CONTACT
@@ -410,7 +410,7 @@ export default function App() {
                     </p>
                     
                     <div className="mt-4 flex justify-start">
-                      <button className="bg-[#181818] text-[#f5f3ee] justify-center w-full md:w-fit font-normal text-md md:text-lg px-12 py-4 md:py-5 rounded-none hover:bg-accent transition-colors inline-flex items-center gap-4 cursor-pointer" style={{ fontFamily: "Montserrat, sans-serif" }}>
+                      <button className="bg-[#181818] text-[#f5f3ee] justify-center w-full md:w-fit font-normal text-md md: px-12 py-4 md:py-5 rounded-none hover:bg-accent transition-colors inline-flex items-center gap-4 cursor-pointer" style={{ fontFamily: "Montserrat, sans-serif" }}>
                         DOWNLOAD RESUME
                       </button>
                     </div>
@@ -456,7 +456,7 @@ export default function App() {
             >
               {/* هدر بخش کارها به همراه دکمه See more در دسکتاپ */}
               <div className="flex flex-col md:flex-row md:items-center justify-between mb-6 md:mb-12 gap-4">
-                <h2 className="font-extrabold text-[#181818] tracking-tight" style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(36px, 4vw, 40px)" }}>
+                <h2 className="font-extrabold text-[#181818] tracking-tight" style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(28px, 4vw, 40px)" }}>
                   Selected work
                 </h2>
                 
@@ -507,7 +507,7 @@ export default function App() {
                 impactFade.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"
               }`}
             >
-              <h2 className="font-extrabold text-[#181818] mb-6 md:mb-12 tracking-tight" style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(36px, 4vw, 40px)" }}>
+              <h2 className="font-extrabold text-[#181818] mb-6 md:mb-12 tracking-tight" style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(28px, 4vw, 40px)" }}>
                 Impact I've driven
               </h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
@@ -530,7 +530,7 @@ export default function App() {
                 aboutFade.isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"
               }`}
             >
-              <h2 className="font-extrabold text-[#181818] mb-6 md:mb-12 tracking-tight" style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(36px, 4vw, 40px)" }}>
+              <h2 className="font-extrabold text-[#181818] mb-6 md:mb-12 tracking-tight" style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(28px, 4vw, 40px)" }}>
                 About me
               </h2>
               <p className="font-light text-[#181818]" style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(18px, 2vw, 24px)", lineHeight: 1.6 }}>
@@ -539,12 +539,12 @@ export default function App() {
           </section>
         </main>
 
-        {/* Contact Section */}
+       {/* Contact Section */}
         <section id="contact" className="w-full bg-[#181818] flex justify-center">
           <div className="w-full max-w-[1440px] px-8 py-10 md:py-24 md:py-32 flex flex-col md:flex-row justify-between items-start gap-16">
             
             <div className="w-full md:w-[60%] flex flex-col gap-6">
-              <h2 className="font-bold text-[#f5f3ee] tracking-tight" style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(36px, 4vw, 48px)" }}>
+              <h2 className="font-bold text-[#f5f3ee] tracking-tight" style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(28px, 4vw, 48px)" }}>
                 Have a complex product problem that needs solving?
               </h2>
               <p className="font-light text-accent text-2xl md:text-3xl" style={{ fontFamily: "Montserrat, sans-serif" }}>Let's talk.</p>
@@ -555,19 +555,25 @@ export default function App() {
               
               <div className="flex items-center justify-between py-6">
                 <span className="text-[#bebcb8] text-sm md:text-md tracking-widest">EMAIL</span>
-                <a href="mailto:amin.abdolmaleki@gmail.com" className="text-[#f5f3ee] font-semibold hover:text-accent transition-colors">amin.abdolmaleki@gmail.com</a>
+                <a href="mailto:amin.abdolmaleki@gmail.com" className="text-[#f5f3ee] font-semibold hover:text-accent transition-colors">1amin.abdolmaleki@gmail.com</a>
               </div>
               <div className="h-px bg-[#f5f3ee]/20" />
 
               <div className="flex items-center justify-between py-6">
-                <span className="text-[#bebcb8] text-sm md:text-md tracking-widest">LINKEDIN</span>
-                <a href="https://linkedin.com/in/amin-abdolmaleki" target="_blank" rel="noopener noreferrer" className="text-[#f5f3ee] font-semibold hover:text-accent transition-colors">linkedin.com/in/amin-abdolmaleki</a>
+                <span className="text-[#bebcb8] text-base md:text-md tracking-widest">LINKEDIN</span>
+                <a href="https://linkedin.com/in/amin-abdolmaleki" target="_blank" rel="noopener noreferrer" className="text-[#f5f3ee] font-semibold hover:text-accent transition-colors underline md:no-underline">
+                  <span className="inline md:hidden">amin-abdolmaleki</span>
+                  <span className="hidden md:inline">linkedin.com/in/amin-abdolmaleki</span>
+                </a>
               </div>
               <div className="h-px bg-[#f5f3ee]/20" />
 
               <div className="flex items-center justify-between py-6">
                 <span className="text-[#bebcb8] text-sm md:text-md tracking-widest">BEHANCE</span>
-                <a href="https://behance.net/amin-abdolmaleki" target="_blank" rel="noopener noreferrer" className="text-[#f5f3ee] font-semibold hover:text-accent transition-colors">behance.net/amin-abdolmaleki</a>
+                <a href="https://behance.net/amin-abdolmaleki" target="_blank" rel="noopener noreferrer" className="text-[#f5f3ee] font-semibold hover:text-accent transition-colors underline md:no-underline">
+                  <span className="inline md:hidden">amin-abdolmaleki</span>
+                  <span className="hidden md:inline">behance.net/amin-abdolmaleki</span>
+                </a>
               </div>
               <div className="h-px bg-[#f5f3ee]/20" />
             </div>
