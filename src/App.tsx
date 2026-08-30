@@ -444,8 +444,8 @@ export default function App() {
                 </div>
                 
                 {/* کارت مشکی با عرض ۳۵ درصد و افکت نویز (Grain Texture) */}
-                <div className="hidden lg:flex w-[35%] bg-[#181818] flex-col justify-end self-stretch overflow-hidden relative">
-                   <img src="/hero-image2.png" alt="Amin Abdolmaleki" className="w-full h-full object-cover object-bottom z-0" />
+                <div className="hidden lg:flex w-[35%] bg-[#EBE7DF] flex-col justify-end self-stretch overflow-hidden relative">
+                   <img src="/hero-image-light.png" alt="Amin Abdolmaleki" className="w-full h-full object-cover object-bottom z-0" />
                    
                    {/* لایه افکت نویز روی کل کارت */}
                    <div 
