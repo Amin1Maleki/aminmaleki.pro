@@ -7,8 +7,8 @@ const NAV_LINKS = [
 ];
 
 const IMPACT_STATS = [
-  { value: -63, suffix: "%", label: "DEPOSIT ERRORS" },
   { value: 19, suffix: "%", label: "DEPOSIT CONVERSION" },
+  { value: -63, suffix: "%", label: "DEPOSIT ERRORS" },
   { value: 50, suffix: "%", label: "NEW USER ACQUISITION" },
   { value: -24, suffix: "%", label: "DEPOSIT TIME ON TASK" },
   { value: 11, suffix: "%", label: "KYC SUCCESS RATE" },
@@ -190,8 +190,10 @@ function AnimatedCounter({ target, suffix, prefix }: { target: number; suffix: s
   }
 
   return (
-    <div ref={sectionRef} className="flex gap-2 items-center">
+    <div ref={sectionRef} className="flex gap-2 items-end">
+      <div className="min-w-5 md:min-w-6 flex justify-center items-center">
       <p className="font-bold text-accent text-3xl md:text-4xl leading-none">{displaySign}</p>
+    </div>
       <p className="font-bold leading-none tracking-tight whitespace-nowrap text-[#181818]"
         style={{ fontFamily: "Montserrat, sans-serif", fontSize: "clamp(32px, 4vw, 32px)", letterSpacing: "-1.04px" }}>
         {count}{suffix}
@@ -410,7 +412,7 @@ export default function App() {
                     </p>
                     
                     <div className="mt-4 flex justify-start">
-                      <button className="bg-[#181818] text-[#f5f3ee] justify-center w-full md:w-fit font-normal text-md md: px-12 py-4 md:py-5 rounded-none hover:bg-accent transition-colors inline-flex items-center gap-4 cursor-pointer" style={{ fontFamily: "Montserrat, sans-serif" }}>
+                      <button className="bg-[#181818] text-[#f5f3ee] justify-center w-full md:w-fit font-normal text-md md:text-lg px-12 py-4 md:py-5 rounded-none hover:bg-accent transition-colors inline-flex items-center gap-4 cursor-pointer" style={{ fontFamily: "Montserrat, sans-serif" }}>
                         DOWNLOAD RESUME
                       </button>
                     </div>
