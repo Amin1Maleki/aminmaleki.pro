@@ -12,10 +12,25 @@ const IMPACT_STATS = [
   { value: 50, suffix: "%", label: "NEW USER ACQUISITION" },
   { value: -24, suffix: "%", label: "DEPOSIT TIME ON TASK" },
   { value: 11, suffix: "%", label: "KYC SUCCESS RATE" },
-  { value: 12, suffix: "", prefix: "x", label: "BETTER FRAUD DETECTION" },
+  { value: 13, suffix: "", prefix: "x", label: "BETTER FRAUD DETECTION" },
 ];
 
 const PROJECTS = [
+  {
+    title: "Turning a dead end to a next step.",
+    thumbnail: "/bank-redirect-case-study/Thumbnail.png",
+    modalImages: [
+      "/bank-redirect-case-study/Container.png",
+      "/bank-redirect-case-study/Section-1.png",
+      "/bank-redirect-case-study/Section-2.png",
+      "/bank-redirect-case-study/Section-3.png",
+      "/bank-redirect-case-study/Section-4.png",
+      "/bank-redirect-case-study/Section-5.png",
+      "/bank-redirect-case-study/Section-6.png",
+      "/bank-redirect-case-study/Section-7.png",
+      "/bank-redirect-case-study/Section-8.png",
+    ]
+  },
   {
     title: "Designing around user expectations, not assumptions.",
     thumbnail: "/id-deposit-case-study/Thumbnail.png",
@@ -499,7 +514,7 @@ export default function App() {
                 </a>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {PROJECTS.map((project, i) => (
                   <CaseStudyCard key={i} project={project} onClick={() => setActiveProject(i)} />
                 ))}

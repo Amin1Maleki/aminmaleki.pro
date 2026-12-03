@@ -1,6 +1,6 @@
 @import 'tailwindcss';
-
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800;900&display=swap');
+/* Self-hosted Montserrat (variable, weights 100–900) — bundled with the site so every device gets the same font */
+@import '@fontsource-variable/montserrat';
 
 :root {
   --accent: #e85d3f; /* رنگ اکسنت شما */
@@ -17,7 +17,7 @@ body,
   height: 100%;
   scroll-behavior: smooth;
   background-color: #f5f3ee;
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'Montserrat Variable', 'Montserrat', sans-serif;
 }
 
 body {
