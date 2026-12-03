@@ -17,7 +17,7 @@ const IMPACT_STATS = [
 
 const PROJECTS = [
   {
-    title: "Turning a dead end to a next step.",
+    title: "Turning a dead end into a next step.",
     thumbnail: "/bank-redirect-case-study/Thumbnail.png",
     modalImages: [
       "/bank-redirect-case-study/Container.png",
